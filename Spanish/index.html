@@ -6,29 +6,28 @@
     <title>Sebastián Tapia - QF Industria Farmacéutica | Ingeniero de Automatización & IA | Validación GxP</title>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
-        /* (MANTÉN TODO TU CSS EXACTAMENTE IGUAL QUE ANTES, NO LO HE MODIFICADO PARA PRESERVAR TU DISEÑO) */
         *{margin:0;padding:0;box-sizing:border-box;}
-        body{font-family:'Nunito',sans-serif;background:linear-gradient(135deg,#a8edea 0%,#d4f5c9 25%,#b8deff 50%,#c5f0e8 75%,#a0e9d0 100%);min-height:100vh;color:#1a3a2a;overflow-x:hidden;cursor:none;}
-        .aero-bg{position:fixed;inset:0;z-index:0;background:linear-gradient(160deg,#7dd8f5 0%,#b5f0d8 30%,#c8ebff 55%,#aaf0c8 80%,#88d8f8 100%);overflow:hidden;pointer-events:none;}
+        body{font-family:'Nunito',sans-serif;background:linear-gradient(135deg,#a8e4f0 0%,#c9e9f7 25%,#b8deff 50%,#c5e9f2 75%,#a0dcec 100%);min-height:100vh;color:#1a323f;overflow-x:hidden;cursor:none;}
+        .aero-bg{position:fixed;inset:0;z-index:0;background:linear-gradient(160deg,#7dd8f5 0%,#b5e6f2 30%,#c8ebff 55%,#aadff2 80%,#88d8f8 100%);overflow:hidden;pointer-events:none;}
         .aero-orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;animation:orb-drift 20s ease-in-out infinite alternate;}
         .orb1{width:420px;height:420px;background:radial-gradient(circle,#5de8f0,#3bb8e8);top:-90px;left:-70px;animation-duration:22s;}
-        .orb2{width:370px;height:370px;background:radial-gradient(circle,#7ff5c0,#30c890);top:28%;right:-60px;animation-duration:26s;animation-delay:-5s;}
+        .orb2{width:370px;height:370px;background:radial-gradient(circle,#7fdcf2,#30a8cc);top:28%;right:-60px;animation-duration:26s;animation-delay:-5s;}
         .orb3{width:320px;height:320px;background:radial-gradient(circle,#aad4ff,#60aaff);bottom:12%;left:18%;animation-duration:24s;animation-delay:-10s;}
-        .orb4{width:270px;height:270px;background:radial-gradient(circle,#c0f8e0,#50e8b0);bottom:-70px;right:22%;animation-duration:28s;animation-delay:-15s;}
+        .orb4{width:270px;height:270px;background:radial-gradient(circle,#c0eef8,#50c4e4);bottom:-70px;right:22%;animation-duration:28s;animation-delay:-15s;}
         .orb5{width:200px;height:200px;background:radial-gradient(circle,#f0c8ff,#a070d0);top:55%;left:55%;animation-duration:30s;animation-delay:-8s;}
         @keyframes orb-drift{0%{transform:translate(0,0) scale(1);}33%{transform:translate(30px,-20px) scale(1.05);}66%{transform:translate(-20px,30px) scale(.95);}100%{transform:translate(10px,-10px) scale(1.02);}}
         .pharma-layer{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
         .pharma-float{position:absolute;opacity:.42;animation:pharma-bob 12s ease-in-out infinite alternate;}
-        .capsule-1{width:70px;height:28px;top:8%;left:5%;border-radius:14px;background:linear-gradient(90deg,#00ccaa 50%,#e8fffa 50%);box-shadow:inset 0 3px 6px rgba(255,255,255,.7),inset 0 -2px 4px rgba(0,120,100,.12),0 4px 16px rgba(0,180,160,.25);animation-duration:14s;--rot:-15deg;transform:rotate(-15deg);}
+        .capsule-1{width:70px;height:28px;top:8%;left:5%;border-radius:14px;background:linear-gradient(90deg,#00b4d8 50%,#e8fffa 50%);box-shadow:inset 0 3px 6px rgba(255,255,255,.7),inset 0 -2px 4px rgba(0,110,140,.12),0 4px 16px rgba(0,160,200,.25);animation-duration:14s;--rot:-15deg;transform:rotate(-15deg);}
         .capsule-2{width:84px;height:32px;top:20%;right:6%;border-radius:16px;background:linear-gradient(90deg,#e8f4ff 50%,#0099dd 50%);box-shadow:inset 0 3px 6px rgba(255,255,255,.7),inset 0 -2px 4px rgba(0,100,160,.12),0 4px 16px rgba(0,140,200,.25);animation-duration:18s;animation-delay:-3s;--rot:25deg;transform:rotate(25deg);}
         .capsule-3{width:56px;height:24px;bottom:16%;left:3%;border-radius:12px;background:linear-gradient(90deg,#f5c8d8 50%,#fff4f8 50%);box-shadow:inset 0 3px 6px rgba(255,255,255,.7),inset 0 -2px 4px rgba(180,80,120,.1),0 4px 16px rgba(200,100,140,.2);animation-duration:16s;animation-delay:-7s;--rot:-30deg;transform:rotate(-30deg);}
         .capsule-4{width:62px;height:26px;top:50%;right:25%;border-radius:13px;background:linear-gradient(90deg,#f0a050 50%,#fff5e8 50%);box-shadow:inset 0 3px 6px rgba(255,255,255,.7),inset 0 -2px 4px rgba(180,100,20,.12),0 4px 16px rgba(200,120,40,.22);animation-duration:19s;animation-delay:-14s;--rot:40deg;transform:rotate(40deg);}
-        .tablet-1{width:38px;height:38px;top:44%;left:2%;border-radius:50%;background:radial-gradient(circle at 32% 32%,#ffffff,#c8eef2);box-shadow:inset 0 -3px 6px rgba(0,0,0,.08),0 4px 16px rgba(0,180,180,.2);animation-duration:20s;animation-delay:-2s;--rot:0deg;position:relative;}
-        .tablet-1::after{content:'';position:absolute;top:50%;left:15%;right:15%;height:2px;background:rgba(0,140,140,.3);border-radius:1px;transform:translateY(-50%);}
+        .tablet-1{width:38px;height:38px;top:44%;left:2%;border-radius:50%;background:radial-gradient(circle at 32% 32%,#ffffff,#c8eef2);box-shadow:inset 0 -3px 6px rgba(0,0,0,.08),0 4px 16px rgba(0,165,205,.2);animation-duration:20s;animation-delay:-2s;--rot:0deg;position:relative;}
+        .tablet-1::after{content:'';position:absolute;top:50%;left:15%;right:15%;height:2px;background:rgba(0,130,170,.3);border-radius:1px;transform:translateY(-50%);}
         .tablet-2{width:30px;height:30px;bottom:34%;right:4%;border-radius:50%;background:radial-gradient(circle at 32% 32%,#b8dcff,#5588bb);box-shadow:inset 0 -3px 6px rgba(0,0,0,.1),0 4px 16px rgba(60,120,200,.25);animation-duration:22s;animation-delay:-9s;--rot:0deg;position:relative;}
         .tablet-2::before{content:'';position:absolute;top:50%;left:18%;right:18%;height:2px;background:rgba(255,255,255,.5);border-radius:1px;transform:translateY(-50%);}
         .tablet-2::after{content:'';position:absolute;left:50%;top:18%;bottom:18%;width:2px;background:rgba(255,255,255,.5);border-radius:1px;transform:translateX(-50%);}
-        .tablet-3{width:28px;height:28px;bottom:50%;left:42%;border-radius:50%;background:radial-gradient(circle at 32% 32%,#a0e8b8,#40a870);box-shadow:inset 0 -3px 6px rgba(0,0,0,.1),0 4px 16px rgba(40,160,100,.25);animation-duration:24s;animation-delay:-8s;--rot:0deg;}
+        .tablet-3{width:28px;height:28px;bottom:50%;left:42%;border-radius:50%;background:radial-gradient(circle at 32% 32%,#a0dcf0,#0096c7);box-shadow:inset 0 -3px 6px rgba(0,0,0,.1),0 4px 16px rgba(40,140,180,.25);animation-duration:24s;animation-delay:-8s;--rot:0deg;}
         .syrup-bottle{top:63%;right:10%;animation-duration:17s;animation-delay:-5s;--rot:8deg;transform:rotate(8deg);}
         .syrup-body{width:34px;height:48px;background:linear-gradient(135deg,rgba(255,200,80,.85),rgba(240,160,40,.7));border-radius:0 0 8px 8px;border:2px solid rgba(200,140,20,.35);position:relative;box-shadow:inset 0 -8px 16px rgba(180,100,0,.2),0 4px 16px rgba(200,140,20,.25);}
         .syrup-body::before{content:'';position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:16px;height:12px;background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(200,230,240,.7));border-radius:3px 3px 0 0;border:2px solid rgba(200,140,20,.35);border-bottom:none;}
@@ -47,8 +46,8 @@
         .syringe-markings{position:absolute;top:2px;left:12px;right:12px;height:10px;display:flex;justify-content:space-between;align-items:flex-end;}
         .syringe-markings span{width:1.5px;height:100%;background:rgba(0,120,180,.2);}
         .blister{top:76%;left:52%;animation-duration:23s;animation-delay:-13s;--rot:-5deg;transform:rotate(-5deg);}
-        .blister-card{width:66px;height:42px;background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(230,245,240,.75));border-radius:5px;border:1.5px solid rgba(0,180,160,.25);display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);padding:4px;gap:2.5px;box-shadow:0 4px 14px rgba(0,180,160,.18);}
-        .blister-pill{border-radius:50%;background:radial-gradient(circle at 32% 32%,rgba(255,255,255,.95),rgba(0,200,180,.4));border:1.5px solid rgba(0,180,160,.35);box-shadow:inset 0 -2px 3px rgba(0,0,0,.06);}
+        .blister-card{width:66px;height:42px;background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(230,245,240,.75));border-radius:5px;border:1.5px solid rgba(0,160,200,.25);display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);padding:4px;gap:2.5px;box-shadow:0 4px 14px rgba(0,160,200,.18);}
+        .blister-pill{border-radius:50%;background:radial-gradient(circle at 32% 32%,rgba(255,255,255,.95),rgba(0,180,216,.4));border:1.5px solid rgba(0,160,200,.35);box-shadow:inset 0 -2px 3px rgba(0,0,0,.06);}
         .dropper{top:36%;right:1%;animation-duration:15s;animation-delay:-6s;--rot:12deg;transform:rotate(12deg);}
         .dropper-body{width:26px;height:38px;background:linear-gradient(135deg,rgba(160,120,200,.55),rgba(120,80,180,.45));border-radius:0 0 6px 6px;border:2px solid rgba(120,80,180,.35);position:relative;box-shadow:0 4px 14px rgba(120,80,180,.25);}
         .dropper-body::before{content:'';position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:14px;height:9px;background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(200,190,220,.7));border-radius:3px 3px 0 0;border:1.5px solid rgba(120,80,180,.3);border-bottom:none;}
@@ -60,11 +59,11 @@
         .pill-bottle-body::before{content:'';position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:18px;height:10px;background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(230,210,210,.7));border-radius:3px 3px 0 0;border:2px solid rgba(180,80,80,.3);border-bottom:none;}
         .pill-bottle-label{position:absolute;top:8px;left:3px;right:3px;height:18px;background:rgba(255,255,255,.75);border-radius:2px;border:1px solid rgba(180,80,80,.15);}
         @keyframes pharma-bob{0%{transform:translateY(0) rotate(var(--rot,0deg));}25%{transform:translateY(-14px) rotate(calc(var(--rot,0deg) + 4deg));}50%{transform:translateY(-5px) rotate(calc(var(--rot,0deg) - 3deg));}75%{transform:translateY(-18px) rotate(calc(var(--rot,0deg) + 2deg));}100%{transform:translateY(-10px) rotate(calc(var(--rot,0deg) + 5deg));}}
-        .cursor-dot{position:fixed;width:8px;height:8px;border-radius:50%;pointer-events:none;z-index:10001;background:#fff;box-shadow:0 0 0 1.5px rgba(0,100,90,.5),0 0 8px rgba(0,204,170,.6),0 0 20px rgba(0,180,200,.25);transform:translate(-50%,-50%);will-change:transform;transition:width .15s,height .15s,box-shadow .15s,background .15s;}
-        .cursor-dot.hovering{width:12px;height:12px;background:rgba(0,204,170,.9);box-shadow:0 0 0 2px rgba(0,100,90,.6),0 0 14px rgba(0,204,170,.8),0 0 30px rgba(0,180,200,.35);}
-        .cursor-glow{position:fixed;width:90px;height:90px;border-radius:50%;pointer-events:none;z-index:9998;background:radial-gradient(circle,rgba(0,204,170,.2) 0%,rgba(0,153,221,.08) 40%,transparent 70%);transform:translate(-50%,-50%);will-change:transform;filter:blur(4px);}
-        .cursor-capsule{position:fixed;width:40px;height:18px;border-radius:9px;pointer-events:none;z-index:9999;background:linear-gradient(90deg,#00ccaa 48%,#e8fffa 48%,#e8fffa 52%,#f0f8ff 52%);box-shadow:0 0 10px rgba(0,204,170,.5),0 0 24px rgba(0,180,200,.3),0 0 44px rgba(0,153,221,.12),inset 0 2px 3px rgba(255,255,255,.7),inset 0 -1px 2px rgba(0,100,80,.08);transform:translate(-50%,-50%);will-change:transform;opacity:.7;}
-        .cursor-capsule .cap-line{position:absolute;top:50%;left:47%;width:6%;height:55%;background:rgba(0,160,140,.12);border-radius:1px;transform:translateY(-50%);}
+        .cursor-dot{position:fixed;width:8px;height:8px;border-radius:50%;pointer-events:none;z-index:10001;background:#fff;box-shadow:0 0 0 1.5px rgba(0,110,140,.5),0 0 8px rgba(0,180,216,.6),0 0 20px rgba(0,160,200,.25);transform:translate(-50%,-50%);will-change:transform;transition:width .15s,height .15s,box-shadow .15s,background .15s;}
+        .cursor-dot.hovering{width:12px;height:12px;background:rgba(0,180,216,.9);box-shadow:0 0 0 2px rgba(0,110,140,.6),0 0 14px rgba(0,180,216,.8),0 0 30px rgba(0,160,200,.35);}
+        .cursor-glow{position:fixed;width:90px;height:90px;border-radius:50%;pointer-events:none;z-index:9998;background:radial-gradient(circle,rgba(0,180,216,.2) 0%,rgba(0,153,221,.08) 40%,transparent 70%);transform:translate(-50%,-50%);will-change:transform;filter:blur(4px);}
+        .cursor-capsule{position:fixed;width:40px;height:18px;border-radius:9px;pointer-events:none;z-index:9999;background:linear-gradient(90deg,#00b4d8 48%,#e8fffa 48%,#e8fffa 52%,#f0f8ff 52%);box-shadow:0 0 10px rgba(0,180,216,.5),0 0 24px rgba(0,160,200,.3),0 0 44px rgba(0,153,221,.12),inset 0 2px 3px rgba(255,255,255,.7),inset 0 -1px 2px rgba(0,110,140,.08);transform:translate(-50%,-50%);will-change:transform;opacity:.7;}
+        .cursor-capsule .cap-line{position:absolute;top:50%;left:47%;width:6%;height:55%;background:rgba(0,150,170,.12);border-radius:1px;transform:translateY(-50%);}
         .cursor-trail{position:fixed;inset:0;pointer-events:none;z-index:9997;overflow:hidden;}
         .trail-p{position:absolute;pointer-events:none;will-change:transform,opacity;}
         .trail-cross{width:10px;height:10px;animation:trail-out .7s ease-out forwards;}
@@ -78,30 +77,30 @@
         @keyframes trail-out{0%{opacity:.7;transform:translate(0,0) scale(1) rotate(var(--r,0deg));}100%{opacity:0;transform:translate(var(--tx,0px),var(--ty,0px)) scale(.2) rotate(calc(var(--r,0deg) + 90deg));}}
         @media(hover:none)and (pointer:coarse){body{cursor:auto;}.cursor-glow,.cursor-capsule,.cursor-trail,.cursor-dot{display:none!important;}}
         @media(hover:hover){a,button,.jump-btn,.btn-aero,.top-bar-links a,.music-toggle,.music-ctrl-btn,.music-vol,.music-playlist li,.progress-bar{cursor:none;}}
-        .glass{background:rgba(255,255,255,.38);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1.5px solid rgba(255,255,255,.6);border-radius:20px;box-shadow:0 8px 32px rgba(80,200,180,.15),inset 0 1px 0 rgba(255,255,255,.7);}
-        .glass-dark{background:rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.45);border-radius:16px;box-shadow:0 4px 20px rgba(60,160,160,.12);}
+        .glass{background:rgba(255,255,255,.38);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1.5px solid rgba(255,255,255,.6);border-radius:20px;box-shadow:0 8px 32px rgba(80,185,215,.15),inset 0 1px 0 rgba(255,255,255,.7);}
+        .glass-dark{background:rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.45);border-radius:16px;box-shadow:0 4px 20px rgba(60,150,195,.12);}
         .page{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:16px 16px 60px;}
         .top-bar{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;margin-bottom:8px;}
-        .logo-text{font-weight:800;font-size:15px;color:#0a5a4a;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;}
+        .logo-text{font-weight:800;font-size:15px;color:#0a5064;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;}
         .logo-text span{color:#0099bb;font-size:18px;}
         .top-bar-links{display:flex;gap:8px;}
-        .top-bar-links a{font-size:11px;font-weight:700;padding:5px 12px;border-radius:50px;background:linear-gradient(135deg,#00ccaa,#0099dd);color:#fff;text-decoration:none;box-shadow:0 2px 8px rgba(0,180,160,.3);transition:all .2s;display:inline-flex;align-items:center;gap:5px;}
-        .top-bar-links a:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(0,180,160,.45);}
+        .top-bar-links a{font-size:11px;font-weight:700;padding:5px 12px;border-radius:50px;background:linear-gradient(135deg,#00b4d8,#0099dd);color:#fff;text-decoration:none;box-shadow:0 2px 8px rgba(0,160,200,.3);transition:all .2s;display:inline-flex;align-items:center;gap:5px;}
+        .top-bar-links a:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(0,160,200,.45);}
         .top-bar-links a svg{width:13px;height:13px;}
         .jump-nav{padding:10px 20px;margin-bottom:18px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;}
-        .jump-btn{font-size:12.5px;font-weight:700;padding:7px 18px;border-radius:50px;text-decoration:none;border:none;transition:all .2s;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#085050;border:1.5px solid rgba(0,180,200,.35);box-shadow:0 2px 10px rgba(0,160,180,.12);}
-        .jump-btn:hover{background:linear-gradient(135deg,#00ccaa,#0099dd);color:#fff;border-color:transparent;box-shadow:0 4px 16px rgba(0,180,200,.4);transform:translateY(-2px);}
+        .jump-btn{font-size:12.5px;font-weight:700;padding:7px 18px;border-radius:50px;text-decoration:none;border:none;transition:all .2s;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#084a5c;border:1.5px solid rgba(0,165,205,.35);box-shadow:0 2px 10px rgba(0,150,180,.12);}
+        .jump-btn:hover{background:linear-gradient(135deg,#00b4d8,#0099dd);color:#fff;border-color:transparent;box-shadow:0 4px 16px rgba(0,160,200,.4);transform:translateY(-2px);}
         .jump-btn:hover svg{stroke:#fff;}
         .jump-btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;}
         .hero{padding:44px 36px 36px;margin-bottom:22px;text-align:center;}
         .hero-tag{display:inline-block;font-size:11.5px;font-weight:700;color:#007799;background:rgba(0,200,220,.18);border:1px solid rgba(0,200,220,.35);border-radius:50px;padding:5px 16px;margin-bottom:16px;letter-spacing:.5px;text-transform:uppercase;}
         .hero-logos{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:14px;flex-wrap:wrap;}
         .hero-logo-wrap{display:flex;flex-direction:column;align-items:center;gap:2px;}
-        .hero-logo-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#5a9080;}
-        .hero-x{font-size:20px;font-weight:300;color:#a0c8c0;line-height:1;}
-        .hero h1{font-size:32px;font-weight:800;color:#0a4a3a;line-height:1.15;margin-bottom:10px;}
+        .hero-logo-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#5a8595;}
+        .hero-x{font-size:20px;font-weight:300;color:#a0c2cc;line-height:1;}
+        .hero h1{font-size:32px;font-weight:800;color:#0a4256;line-height:1.15;margin-bottom:10px;}
         .hero h1 em{font-style:normal;color:#0088bb;}
-        .hero-subtitle{font-size:14.5px;color:#2a5a4a;line-height:1.7;max-width:680px;margin:0 auto 18px;font-weight:400;}
+        .hero-subtitle{font-size:14.5px;color:#2a5060;line-height:1.7;max-width:680px;margin:0 auto 18px;font-weight:400;}
         .hero-invest{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,rgba(245,158,11,.12),rgba(239,68,68,.08));border:1.5px solid rgba(245,158,11,.3);border-radius:14px;padding:10px 20px;margin-bottom:24px;}
         .hero-invest-icon{width:36px;height:36px;border-radius:10px;flex-shrink:0;background:linear-gradient(135deg,#f59e0b,#ef4444);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(245,158,11,.3);}
         .hero-invest-icon svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
@@ -110,128 +109,128 @@
         .hero-invest-text span{font-size:11.5px;color:#b45309;font-weight:600;}
         .hero-btn-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
         .btn-aero{font-size:13px;font-weight:700;padding:10px 20px;border-radius:50px;text-decoration:none;border:none;transition:all .2s;display:inline-block;}
-        .btn-primary-aero{background:linear-gradient(135deg,#00ccaa 0%,#0099dd 100%);color:#fff;box-shadow:0 3px 12px rgba(0,180,200,.4);}
-        .btn-primary-aero:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,180,200,.5);}
-        .btn-secondary-aero{background:rgba(255,255,255,.55);color:#006688;border:1.5px solid rgba(0,180,200,.4);}
+        .btn-primary-aero{background:linear-gradient(135deg,#00b4d8 0%,#0099dd 100%);color:#fff;box-shadow:0 3px 12px rgba(0,160,200,.4);}
+        .btn-primary-aero:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,160,200,.5);}
+        .btn-secondary-aero{background:rgba(255,255,255,.55);color:#006688;border:1.5px solid rgba(0,165,205,.4);}
         .btn-secondary-aero:hover{background:rgba(255,255,255,.85);transform:translateY(-1px);}
         .stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px;}
         .stat-bubble{padding:18px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;}
         .stat-icon{margin-bottom:8px;color:#0088aa;opacity:.7;}
         .stat-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
         .stat-num{font-size:28px;font-weight:800;color:#0077aa;display:block;line-height:1;}
-        .stat-lbl{font-size:11.5px;color:#2a6a5a;font-weight:600;margin-top:6px;display:block;line-height:1.4;}
-        .section-title{font-size:22px;font-weight:800;color:#083a2a;margin-bottom:6px;}
-        .section-sub{font-size:13.5px;color:#2a6050;line-height:1.6;margin-bottom:18px;}
+        .stat-lbl{font-size:11.5px;color:#2a6070;font-weight:600;margin-top:6px;display:block;line-height:1.4;}
+        .section-title{font-size:22px;font-weight:800;color:#08323f;margin-bottom:6px;}
+        .section-sub{font-size:13.5px;color:#2a5866;line-height:1.6;margin-bottom:18px;}
         .section-wrap{margin-bottom:22px;}
         .exp-block{padding:22px 24px;margin-bottom:14px;position:relative;overflow:hidden;}
-        .exp-block::after{content:'';position:absolute;top:0;right:0;width:80px;height:80px;background:radial-gradient(circle at 100% 0%,rgba(0,200,180,.18),transparent);border-radius:0 20px 0 0;pointer-events:none;}
+        .exp-block::after{content:'';position:absolute;top:0;right:0;width:80px;height:80px;background:radial-gradient(circle at 100% 0%,rgba(0,185,215,.18),transparent);border-radius:0 20px 0 0;pointer-events:none;}
         .exp-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px;flex-wrap:wrap;}
-        .exp-title{font-size:16px;font-weight:700;color:#084a38;}
+        .exp-title{font-size:16px;font-weight:700;color:#08404f;}
         .exp-company{font-size:13px;color:#0099bb;font-weight:600;}
-        .exp-date{font-size:12px;font-weight:600;padding:4px 12px;border-radius:50px;background:rgba(0,200,200,.15);color:#006680;white-space:nowrap;}
+        .exp-date{font-size:12px;font-weight:600;padding:4px 12px;border-radius:50px;background:rgba(0,200,220,.15);color:#006680;white-space:nowrap;}
         .exp-bullets{list-style:none;padding:0;}
-        .exp-bullets li{font-size:13px;color:#2a5a4a;padding:4px 0 4px 18px;position:relative;line-height:1.55;}
-        .exp-bullets li::before{content:"◆";position:absolute;left:0;font-size:8px;color:#00bbaa;top:7px;}
+        .exp-bullets li{font-size:13px;color:#2a5060;padding:4px 0 4px 18px;position:relative;line-height:1.55;}
+        .exp-bullets li::before{content:"◆";position:absolute;left:0;font-size:8px;color:#00b4d8;top:7px;}
         .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px;}
         .proj-card{padding:18px 16px;position:relative;overflow:hidden;display:flex;gap:14px;align-items:flex-start;}
-        .proj-card::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,#00ccaa,#0099dd,#60aaff);border-radius:0 0 16px 16px;}
+        .proj-card::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,#00b4d8,#0099dd,#60aaff);border-radius:0 0 16px 16px;}
         .proj-icon-wrap{flex-shrink:0;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;}
         .proj-icon-wrap svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
-        .proj-icon-wrap.teal{background:linear-gradient(135deg,#00ccaa,#0099dd);}
+        .proj-icon-wrap.teal{background:linear-gradient(135deg,#00b4d8,#0099dd);}
         .proj-icon-wrap.purple{background:linear-gradient(135deg,#7c5ce0,#a78bfa);}
         .proj-icon-wrap.blue{background:linear-gradient(135deg,#0099dd,#60aaff);}
-        .proj-icon-wrap.green{background:linear-gradient(135deg,#40a870,#00ccaa);}
-        .proj-text h4{font-size:14px;font-weight:700;color:#084a38;margin-bottom:5px;}
-        .proj-text p{font-size:12.5px;color:#2a5a4a;line-height:1.55;}
+        .proj-icon-wrap.green{background:linear-gradient(135deg,#0096c7,#00b4d8);}
+        .proj-text h4{font-size:14px;font-weight:700;color:#08404f;margin-bottom:5px;}
+        .proj-text p{font-size:12.5px;color:#2a5060;line-height:1.55;}
         .skills-section{padding:22px 24px;margin-bottom:22px;}
         .skills-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
         .skill-cat h4{font-size:11.5px;font-weight:700;color:#006688;text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;}
         .skill-pills{display:flex;flex-wrap:wrap;gap:5px;}
-        .pill{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:50px;background:rgba(255,255,255,.6);border:1px solid rgba(0,180,180,.3);color:#085050;}
-        .pill.new{background:rgba(0,220,190,.2);border-color:rgba(0,200,180,.5);color:#005a50;}
-        .pill-note{font-size:11px;color:#3a8070;margin-top:12px;}
+        .pill{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:50px;background:rgba(255,255,255,.6);border:1px solid rgba(0,165,205,.3);color:#084a5c;}
+        .pill.new{background:rgba(0,205,225,.2);border-color:rgba(0,185,215,.5);color:#00566b;}
+        .pill-note{font-size:11px;color:#3a7585;margin-top:12px;}
         .certs-section{margin-bottom:22px;}
         .certs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
-        .cert-card{padding:0;position:relative;overflow:hidden;background:rgba(255,255,255,.45);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1.5px solid rgba(255,255,255,.65);border-radius:18px;box-shadow:0 6px 24px rgba(60,160,160,.15),inset 0 1px 0 rgba(255,255,255,.8);transition:transform .25s ease,box-shadow .25s ease;}
-        .cert-card:hover{transform:translateY(-4px);box-shadow:0 10px 32px rgba(60,160,160,.25),inset 0 1px 0 rgba(255,255,255,.8);}
+        .cert-card{padding:0;position:relative;overflow:hidden;background:rgba(255,255,255,.45);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1.5px solid rgba(255,255,255,.65);border-radius:18px;box-shadow:0 6px 24px rgba(60,150,195,.15),inset 0 1px 0 rgba(255,255,255,.8);transition:transform .25s ease,box-shadow .25s ease;}
+        .cert-card:hover{transform:translateY(-4px);box-shadow:0 10px 32px rgba(60,150,195,.25),inset 0 1px 0 rgba(255,255,255,.8);}
         .cert-accent{height:5px;width:100%;}
-        .cert-accent.ai{background:linear-gradient(90deg,#7c5ce0,#a78bfa,#00ccaa);}
-        .cert-accent.pharma{background:linear-gradient(90deg,#00ccaa,#0099dd);}
+        .cert-accent.ai{background:linear-gradient(90deg,#7c5ce0,#a78bfa,#00b4d8);}
+        .cert-accent.pharma{background:linear-gradient(90deg,#00b4d8,#0099dd);}
         .cert-accent.finance{background:linear-gradient(90deg,#f59e0b,#ef4444,#f59e0b);}
-        .cert-accent.data{background:linear-gradient(90deg,#0099dd,#60aaff,#00ccaa);}
+        .cert-accent.data{background:linear-gradient(90deg,#0099dd,#60aaff,#00b4d8);}
         .cert-body{padding:18px 20px 16px;}
         .cert-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px;}
         .cert-badge{min-width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 3px 10px rgba(0,0,0,.12);}
         .cert-badge svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
         .cert-badge.ai{background:linear-gradient(135deg,#7c5ce0,#a78bfa);}
-        .cert-badge.pharma{background:linear-gradient(135deg,#00ccaa,#0099dd);}
+        .cert-badge.pharma{background:linear-gradient(135deg,#00b4d8,#0099dd);}
         .cert-badge.finance{background:linear-gradient(135deg,#f59e0b,#ef4444);}
         .cert-badge.data{background:linear-gradient(135deg,#0099dd,#60aaff);}
         .cert-info{flex:1;min-width:0;}
-        .cert-name{font-size:14.5px;font-weight:700;color:#084a38;line-height:1.3;margin-bottom:3px;}
+        .cert-name{font-size:14.5px;font-weight:700;color:#08404f;line-height:1.3;margin-bottom:3px;}
         .cert-issuer{font-size:12px;color:#0088aa;font-weight:600;}
-        .cert-date{font-size:11px;color:#5a9080;font-weight:600;}
+        .cert-date{font-size:11px;color:#5a8595;font-weight:600;}
         .cert-tags{display:flex;flex-wrap:wrap;gap:5px;}
-        .cert-tag{font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:50px;color:#085050;}
+        .cert-tag{font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:50px;color:#084a5c;}
         .cert-tag.ai{background:rgba(124,92,224,.12);border:1px solid rgba(124,92,224,.25);}
-        .cert-tag.pharma{background:rgba(0,200,180,.12);border:1px solid rgba(0,180,180,.25);}
+        .cert-tag.pharma{background:rgba(0,185,215,.12);border:1px solid rgba(0,165,205,.25);}
         .cert-tag.finance{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.25);}
         .cert-tag.data{background:rgba(0,153,221,.12);border:1px solid rgba(0,153,221,.25);}
         .edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px;}
         .edu-card{padding:18px 20px;position:relative;overflow:hidden;display:flex;gap:14px;align-items:flex-start;}
-        .edu-card::after{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,#00ccaa,#0099dd);border-radius:16px 0 0 16px;}
-        .edu-icon-wrap{flex-shrink:0;width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#00ccaa,#0099dd);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,180,200,.25);}
+        .edu-card::after{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,#00b4d8,#0099dd);border-radius:16px 0 0 16px;}
+        .edu-icon-wrap{flex-shrink:0;width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#00b4d8,#0099dd);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,160,200,.25);}
         .edu-icon-wrap svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
-        .edu-text h4{font-size:14px;font-weight:700;color:#084a38;margin-bottom:4px;}
+        .edu-text h4{font-size:14px;font-weight:700;color:#08404f;margin-bottom:4px;}
         .edu-text .edu-inst{font-size:13px;color:#0099bb;font-weight:600;margin-bottom:2px;}
-        .edu-text .edu-year{font-size:12px;color:#2a6a5a;}
+        .edu-text .edu-year{font-size:12px;color:#2a6070;}
         .contact-block{padding:28px 36px;text-align:center;margin-bottom:22px;}
-        .contact-block p{font-size:14px;color:#2a6050;margin-bottom:6px;}
-        .contact-info{margin-top:16px;font-size:12.5px;color:#4a8070;line-height:1.8;}
-        .contact-info strong{color:#2a5a4a;}
+        .contact-block p{font-size:14px;color:#2a5866;margin-bottom:6px;}
+        .contact-info{margin-top:16px;font-size:12.5px;color:#4a7585;line-height:1.8;}
+        .contact-info strong{color:#2a5060;}
         .lang-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:16px;}
         .lang-pill{font-size:12px;font-weight:700;padding:6px 16px;border-radius:50px;}
-        .lang-native{background:linear-gradient(135deg,#00ccaa,#00a888);color:#fff;}
+        .lang-native{background:linear-gradient(135deg,#00b4d8,#0096c7);color:#fff;}
         .lang-prof{background:linear-gradient(135deg,#0099dd,#0077bb);color:#fff;}
         .lang-begin{background:linear-gradient(135deg,#a070d0,#8050b0);color:#fff;}
-        .footer{text-align:center;padding:16px;font-size:12px;color:#3a7060;}
+        .footer{text-align:center;padding:16px;font-size:12px;color:#3a6675;}
         .footer a{color:#0099bb;text-decoration:none;}
         .footer a:hover{text-decoration:underline;}
         .fade-section{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease;}
         .fade-section.visible{opacity:1;transform:translateY(0);}
-        .music-toggle{position:fixed;bottom:24px;right:24px;z-index:200;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#00ccaa,#0099dd);border:none;box-shadow:0 4px 16px rgba(0,180,200,.45);display:flex;align-items:center;justify-content:center;transition:all .3s ease;color:#fff;font-size:20px;}
-        .music-toggle:hover{transform:scale(1.08);box-shadow:0 6px 22px rgba(0,180,200,.55);}
+        .music-toggle{position:fixed;bottom:24px;right:24px;z-index:200;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#00b4d8,#0099dd);border:none;box-shadow:0 4px 16px rgba(0,160,200,.45);display:flex;align-items:center;justify-content:center;transition:all .3s ease;color:#fff;font-size:20px;}
+        .music-toggle:hover{transform:scale(1.08);box-shadow:0 6px 22px rgba(0,160,200,.55);}
         .music-toggle.playing{animation:pulse-glow 2s ease-in-out infinite;}
-        @keyframes pulse-glow{0%,100%{box-shadow:0 4px 16px rgba(0,180,200,.45);}50%{box-shadow:0 4px 28px rgba(0,200,180,.7),0 0 40px rgba(0,180,200,.2);}}
-        .music-panel{position:fixed;bottom:82px;right:24px;z-index:199;width:280px;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1.5px solid rgba(255,255,255,.7);border-radius:18px;box-shadow:0 8px 32px rgba(0,160,180,.2),inset 0 1px 0 rgba(255,255,255,.8);padding:18px 20px;opacity:0;transform:translateY(10px) scale(.96);pointer-events:none;transition:all .3s ease;}
+        @keyframes pulse-glow{0%,100%{box-shadow:0 4px 16px rgba(0,160,200,.45);}50%{box-shadow:0 4px 28px rgba(0,185,215,.7),0 0 40px rgba(0,160,200,.2);}}
+        .music-panel{position:fixed;bottom:82px;right:24px;z-index:199;width:280px;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1.5px solid rgba(255,255,255,.7);border-radius:18px;box-shadow:0 8px 32px rgba(0,150,180,.2),inset 0 1px 0 rgba(255,255,255,.8);padding:18px 20px;opacity:0;transform:translateY(10px) scale(.96);pointer-events:none;transition:all .3s ease;}
         .music-panel.open{opacity:1;transform:translateY(0) scale(1);pointer-events:all;}
         .music-now{font-size:11px;font-weight:700;color:#0088aa;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;}
-        .music-track-name{font-size:14px;font-weight:700;color:#084a38;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-        .music-artist{font-size:12px;color:#2a6a5a;margin-bottom:14px;}
-        .music-progress{width:100%;height:4px;background:rgba(0,180,180,.15);border-radius:2px;margin-bottom:6px;cursor:pointer;position:relative;}
-        .music-progress-fill{height:100%;background:linear-gradient(90deg,#00ccaa,#0099dd);border-radius:2px;width:0%;transition:width .3s linear;}
-        .music-time{display:flex;justify-content:space-between;font-size:10px;color:#5a9080;margin-bottom:12px;}
+        .music-track-name{font-size:14px;font-weight:700;color:#08404f;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+        .music-artist{font-size:12px;color:#2a6070;margin-bottom:14px;}
+        .music-progress{width:100%;height:4px;background:rgba(0,165,205,.15);border-radius:2px;margin-bottom:6px;cursor:pointer;position:relative;}
+        .music-progress-fill{height:100%;background:linear-gradient(90deg,#00b4d8,#0099dd);border-radius:2px;width:0%;transition:width .3s linear;}
+        .music-time{display:flex;justify-content:space-between;font-size:10px;color:#5a8595;margin-bottom:12px;}
         .music-controls{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:14px;}
-        .music-ctrl-btn{background:none;border:none;cursor:pointer;font-size:18px;color:#085050;transition:all .15s;padding:4px;}
+        .music-ctrl-btn{background:none;border:none;cursor:pointer;font-size:18px;color:#084a5c;transition:all .15s;padding:4px;}
         .music-ctrl-btn:hover{color:#0088bb;transform:scale(1.15);}
-        .music-ctrl-btn.play-pause{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#00ccaa,#0099dd);color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,180,200,.35);}
-        .music-ctrl-btn.play-pause:hover{transform:scale(1.08);box-shadow:0 4px 14px rgba(0,180,200,.5);color:#fff;}
+        .music-ctrl-btn.play-pause{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#00b4d8,#0099dd);color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,160,200,.35);}
+        .music-ctrl-btn.play-pause:hover{transform:scale(1.08);box-shadow:0 4px 14px rgba(0,160,200,.5);color:#fff;}
         .music-playlist-label{font-size:10px;font-weight:700;color:#0088aa;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;}
         .music-playlist{list-style:none;max-height:120px;overflow-y:auto;}
-        .music-playlist li{padding:6px 8px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;align-items:center;gap:8px;transition:background .15s;color:#2a5a4a;}
-        .music-playlist li:hover{background:rgba(0,200,180,.12);}
-        .music-playlist li.active{background:rgba(0,200,180,.18);color:#005a50;font-weight:700;}
-        .music-playlist li .pl-num{font-size:10px;color:#80b0a0;width:16px;text-align:center;}
+        .music-playlist li{padding:6px 8px;border-radius:8px;font-size:12px;cursor:pointer;display:flex;align-items:center;gap:8px;transition:background .15s;color:#2a5060;}
+        .music-playlist li:hover{background:rgba(0,185,215,.12);}
+        .music-playlist li.active{background:rgba(0,185,215,.18);color:#00566b;font-weight:700;}
+        .music-playlist li .pl-num{font-size:10px;color:#80a5b5;width:16px;text-align:center;}
         .music-playlist li.active .pl-num{color:#0088aa;}
         .music-playlist li .pl-name{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-        .music-playlist li .pl-dur{font-size:10px;color:#80b0a0;}
+        .music-playlist li .pl-dur{font-size:10px;color:#80a5b5;}
         .music-vol-row{display:flex;align-items:center;gap:8px;margin-top:12px;}
-        .music-vol-icon{font-size:13px;color:#5a9080;}
-        .music-vol{flex:1;-webkit-appearance:none;appearance:none;height:3px;background:rgba(0,180,180,.2);border-radius:2px;outline:none;cursor:pointer;}
-        .music-vol::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#00ccaa,#0099dd);cursor:pointer;box-shadow:0 1px 4px rgba(0,180,200,.3);}
+        .music-vol-icon{font-size:13px;color:#5a8595;}
+        .music-vol{flex:1;-webkit-appearance:none;appearance:none;height:3px;background:rgba(0,165,205,.2);border-radius:2px;outline:none;cursor:pointer;}
+        .music-vol::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#00b4d8,#0099dd);cursor:pointer;box-shadow:0 1px 4px rgba(0,160,200,.3);}
         .music-playlist::-webkit-scrollbar{width:4px;}
         .music-playlist::-webkit-scrollbar-track{background:transparent;}
-        .music-playlist::-webkit-scrollbar-thumb{background:rgba(0,180,180,.2);border-radius:2px;}
+        .music-playlist::-webkit-scrollbar-thumb{background:rgba(0,165,205,.2);border-radius:2px;}
         @media(max-width:768px){.hero{padding:28px 20px;}.hero h1{font-size:24px;}.hero-logos svg{width:44px!important;height:44px!important;}.stats-row{grid-template-columns:repeat(2,1fr);}.projects-grid,.edu-grid,.certs-grid{grid-template-columns:1fr;}.skills-cats{grid-template-columns:repeat(2,1fr);}.top-bar{flex-direction:column;gap:8px;align-items:flex-start;}.jump-nav{gap:5px;}.jump-btn{font-size:11.5px;padding:6px 14px;}.contact-block{padding:24px 20px;}.music-panel{right:12px;bottom:76px;width:260px;}.music-toggle{bottom:16px;right:16px;width:44px;height:44px;font-size:18px;}.syringe,.dropper,.pill-bottle{display:none;}.pharma-float{opacity:.35;}.hero-invest{padding:8px 16px;}}
         @media(max-width:480px){.stats-row{grid-template-columns:1fr 1fr;}.skills-cats{grid-template-columns:1fr;}.jump-btn{font-size:11px;padding:5px 11px;}.capsule-1,.capsule-3,.vial,.blister,.capsule-4,.tablet-3{display:none;}.pharma-float{opacity:.32;}.hero-logos svg{width:38px!important;height:38px!important;}.hero-invest{flex-direction:column;text-align:center;}}
     </style>
@@ -280,7 +279,7 @@
         <div class="hero-tag">Químico Farmacéutico · Ingeniero de Automatización & IA · Experto en Validación de Sistemas (GxP) · Constructor de Flujos Multi-Agente</div>
         <div class="hero-logos">
             <div class="hero-logo-wrap">
-                <svg width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="2" y="2" width="48" height="48" rx="12" fill="#00b894" opacity=".15"/><rect x="6" y="6" width="40" height="40" rx="10" fill="#00b894"/><rect x="20" y="12" width="12" height="28" rx="2.5" fill="#fff"/><rect x="12" y="20" width="28" height="12" rx="2.5" fill="#fff"/></svg>
+                <svg width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="2" y="2" width="48" height="48" rx="12" fill="#00a6c8" opacity=".15"/><rect x="6" y="6" width="40" height="40" rx="10" fill="#00a6c8"/><rect x="20" y="12" width="12" height="28" rx="2.5" fill="#fff"/><rect x="12" y="20" width="28" height="12" rx="2.5" fill="#fff"/></svg>
                 <span class="hero-logo-label">Farma</span>
             </div>
             <span class="hero-x">×</span>
@@ -291,8 +290,8 @@
             <span class="hero-x">×</span>
             <div class="hero-logo-wrap">
                 <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
-                    <rect x="2" y="2" width="48" height="48" rx="12" fill="#00b894" opacity=".15"/>
-                    <rect x="6" y="6" width="40" height="40" rx="10" fill="#00b894"/>
+                    <rect x="2" y="2" width="48" height="48" rx="12" fill="#00a6c8" opacity=".15"/>
+                    <rect x="6" y="6" width="40" height="40" rx="10" fill="#00a6c8"/>
                     <rect x="12" y="28" width="6" height="12" rx="1.5" fill="#fff" opacity=".9"/>
                     <rect x="21" y="22" width="6" height="18" rx="1.5" fill="#fff" opacity=".9"/>
                     <rect x="30" y="16" width="6" height="24" rx="1.5" fill="#fff" opacity=".9"/>
@@ -343,7 +342,7 @@
         <p class="section-title">Proyectos Personales y Desarrollo con IA</p>
         <p class="section-sub">Infraestructura autoalojada, flujos de trabajo multi-agente y desarrollo de aplicaciones asistidas por IA</p>
         <div class="projects-grid">
-             <div class="proj-card glass-dark"><div class="proj-icon-wrap green"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><div class="proj-text"><h4>🤖 Pipeline de Automatización de Contenido con IA (Multi-Agente)</h4><p>Orquestación <strong>end-to-end</strong> en Oracle Cloud usando <strong>n8n</strong> y <strong>Docker</strong>. Integra <strong>Ollama</strong> (LLMs locales) para generación de guiones, <strong>Google Gemini API</strong> para creación de imágenes, <strong>Edge-TTS</strong> para síntesis de voz y <strong>FFmpeg</strong> para renderizado de video, con entrega automática vía Telegram Bot.</p><p><em>Impacto: Reducción del 90% en el tiempo de producción manual, con trazabilidad completa y manejo robusto de archivos binarios en entornos containerizados.</em></p></div></div>
+             <div class="proj-card glass-dark"><div class="proj-icon-wrap green"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><div class="proj-text"><h4>🤖 Pipeline de Automatización de Contenido con IA (Multi-Agente)</h4><p>Orquestación <strong>end-to-end</strong> en Oracle Cloud usando <strong>n8n</strong> y <strong>Docker</strong>. Integra <strong>Ollama</strong> (LLMs locales) para generación de guiones, <strong>Google Gemini API</strong> para creación de imágenes, <strong>Edge-TTS</strong> para síntesis de voz y <strong>FFmpeg</strong> para renderizado de video, con entrega automática vía Telegram Bot.</p><p><em>Impacto: Reducción del 90% en el tiempo de producción manual, con trazabilidad completa y manejo robusto de archivos binarios en entornos containerizados.</em></p><p style="margin-top:6px;"><a href="https://github.com/SebaPharma/automatic-content-text-voice-telegrambot-n8n" target="_blank" rel="noopener" style="color:#0099dd;font-weight:700;font-size:12px;text-decoration:none;">🔗 Ver código y arquitectura en GitHub →</a></p></div></div>
             <div class="proj-card glass-dark"><div class="proj-icon-wrap teal"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><polyline points="7 12 10 9 13 11 17 7"/></svg></div><div class="proj-text"><h4>Dashboard de Fabricación GxP</h4><p>Dashboards web conectados a hojas de datos de fabricación en Google Drive, entregando visibilidad en tiempo real de registros de fabricación y KPIs de proceso.</p></div></div>
             <div class="proj-card glass-dark"><div class="proj-icon-wrap purple"><svg viewBox="0 0 24 24"><rect x="3" y="2" width="18" height="8" rx="2"/><rect x="3" y="12" width="18" height="8" rx="2"/><circle cx="7" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="7" cy="16" r="1" fill="currentColor" stroke="none"/></svg></div><div class="proj-text"><h4>Servidor de Inferencia LLM Autoalojado</h4><p>Despliegue de inferencia LLM local vía Ollama en Oracle Cloud Free Tier, habilitando ejecución de modelos de IA privada, segura y sin costo. Ejecutando variantes de LLaMA y Mistral.</p></div></div>
             <div class="proj-card glass-dark"><div class="proj-icon-wrap blue"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><line x1="12" y1="7.5" x2="5" y2="16.5"/><line x1="12" y1="7.5" x2="19" y2="16.5"/><line x1="5" y1="19" x2="19" y2="19"/></svg></div><div class="proj-text"><h4>Infraestructura de Flujos Multi-Agente</h4><p>Pipelines de automatización multi-agente usando PocketFlow/OpenFlow, orquestados a través de n8n con integraciones REST API. Desplegados de forma híbrida en Oracle Cloud y Raspberry Pi.</p></div></div>
@@ -365,18 +364,46 @@
     </div>
 
     <div class="certs-section fade-section" id="certifications">
-        <p class="section-title">Certificaciones</p>
-        <p class="section-sub">Credenciales profesionales en IA, calidad farmacéutica y análisis financiero</p>
+        <p class="section-title">Certificaciones (16)</p>
+        <p class="section-sub">Distribución: 11 en calidad farmacéutica y GxP · 3 en Inteligencia Artificial · 1 en programación · 1 en finanzas.</p>
         <div class="certs-grid">
-            <div class="cert-card"><div class="cert-accent ai"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge ai"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2.5"/><circle cx="12" cy="12" r="2.5"/><line x1="8" y1="5" x2="8" y2="2"/><line x1="16" y1="5" x2="16" y2="2"/><line x1="8" y1="19" x2="8" y2="22"/><line x1="16" y1="19" x2="16" y2="22"/><line x1="5" y1="9" x2="2" y2="9"/><line x1="5" y1="15" x2="2" y2="15"/><line x1="19" y1="9" x2="22" y2="9"/><line x1="19" y1="15" x2="22" y2="15"/></svg></div><div class="cert-info"><div class="cert-name">Claude Code in Action</div><div class="cert-issuer">Anthropic</div><div class="cert-date">Emitido Mar 2026</div></div></div><div class="cert-tags"><span class="cert-tag ai">Ingeniería de IA</span><span class="cert-tag ai">Generación de Código</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent ai"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge ai"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg></div><div class="cert-info"><div class="cert-name">Certificado de Finalización: Claude 101</div><div class="cert-issuer">Anthropic</div><div class="cert-date">Emitido Mar 2026</div></div></div><div class="cert-tags"><span class="cert-tag ai">Fundamentos de IA</span><span class="cert-tag ai">Prompting</span><span class="cert-tag ai">Programación Agéntica</span></div></div></div>
-             <div class="cert-card"><div class="cert-accent ai"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge ai"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg></div><div class="cert-info"><div class="cert-name">Inteligencia Artificial para la Industria Farmacéutica</div><div class="cert-issuer">USECAP</div><div class="cert-date">Emitido Sept 2026</div></div></div><div class="cert-tags"><span class="cert-tag ai">Fundamentos de IA</span><span class="cert-tag ai">Industria Farmacéutica</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent finance"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge finance"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="cert-info"><div class="cert-name">Análisis Técnico y Trading</div><div class="cert-issuer">Desarrollo Profesional Online</div><div class="cert-date">Emitido Feb 2024</div></div></div><div class="cert-tags"><span class="cert-tag finance">Valores</span><span class="cert-tag finance">Análisis de Inversiones</span><span class="cert-tag finance">Indicadores Técnicos</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Validación de Sistemas Computarizados con Impacto GxP</div><div class="cert-issuer">Formar Chile</div><div class="cert-date">16 horas — presencial</div></div></div><div class="cert-tags"><span class="cert-tag pharma">VSC</span><span class="cert-tag pharma">Cumplimiento GxP</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v4l-5 11a2 2 0 0 0 1.8 2.8h10.4a2 2 0 0 0 1.8-2.8L14 7V3"/><line x1="9" y1="14" x2="15" y2="14"/></svg></div><div class="cert-info"><div class="cert-name">Validación de Limpieza en Fabricación Farmacéutica</div><div class="cert-issuer">Wackerling S.A.</div><div class="cert-date">8 horas — e-learning</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Validación de Limpieza</span><span class="cert-tag pharma">GMP</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg></div><div class="cert-info"><div class="cert-name">Auditoría GMP y Gestión de Riesgos</div><div class="cert-issuer">Programa Industria Farmacéutica</div><div class="cert-date">Desarrollo profesional</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Auditoría GMP</span><span class="cert-tag pharma">Gestión de Riesgos</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent data"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge data"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><div class="cert-info"><div class="cert-name">Introducción a Analítica de Datos y Python</div><div class="cert-issuer">Formación Complementaria</div><div class="cert-date">En curso</div></div></div><div class="cert-tags"><span class="cert-tag data">Python</span><span class="cert-tag data">Analítica de Datos</span></div></div></div>
-            <div class="cert-card"><div class="cert-accent data"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge data"><svg viewBox="0 0 24 24"><path d="M4 20L14 12L4 4"/><line x1="14" y1="20" x2="22" y2="20"/></svg></div><div class="cert-info"><div class="cert-name">Análisis Estadístico — Minitab</div><div class="cert-issuer">Aplicado a Revisión Anual de Producto</div><div class="cert-date">Desarrollo profesional</div></div></div><div class="cert-tags"><span class="cert-tag data">Minitab</span><span class="cert-tag data">Análisis Estadístico</span></div></div></div>
+            
+            <!-- IA (3) -->
+            <div class="cert-card"><div class="cert-accent ai"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge ai"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2.5"/><circle cx="12" cy="12" r="2.5"/><line x1="8" y1="5" x2="8" y2="2"/><line x1="16" y1="5" x2="16" y2="2"/><line x1="8" y1="19" x2="8" y2="22"/><line x1="16" y1="19" x2="16" y2="22"/><line x1="5" y1="9" x2="2" y2="9"/><line x1="5" y1="15" x2="2" y2="15"/><line x1="19" y1="9" x2="22" y2="9"/><line x1="19" y1="15" x2="22" y2="15"/></svg></div><div class="cert-info"><div class="cert-name">Claude Code in Action</div><div class="cert-issuer">Anthropic</div><div class="cert-date">Mar 2026</div></div></div><div class="cert-tags"><span class="cert-tag ai">Ingeniería de IA</span><span class="cert-tag ai">Generación de Código</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent ai"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge ai"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg></div><div class="cert-info"><div class="cert-name">Certificate of Completion: Claude 101</div><div class="cert-issuer">Anthropic</div><div class="cert-date">Mar 2026</div></div></div><div class="cert-tags"><span class="cert-tag ai">Fundamentos de IA</span><span class="cert-tag ai">Prompting</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent ai"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge ai"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg></div><div class="cert-info"><div class="cert-name">IA para la Industria Farmacéutica</div><div class="cert-issuer">USECAP</div><div class="cert-date">Sept 2026</div></div></div><div class="cert-tags"><span class="cert-tag ai">IA Aplicada</span><span class="cert-tag ai">Farma</span></div></div></div>
+
+            <!-- FARMA / GxP (11) -->
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Validación de Sistemas Computarizados (GxP)</div><div class="cert-issuer">Formar Chile</div><div class="cert-date">Abr 2018</div></div></div><div class="cert-tags"><span class="cert-tag pharma">VSC</span><span class="cert-tag pharma">Cumplimiento</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Validación de Hojas de Cálculo</div><div class="cert-issuer">Grupo Terra Farma</div><div class="cert-date">Jul 2022</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Excel</span><span class="cert-tag pharma">GxP</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Validación de Limpieza en Fabricación</div><div class="cert-issuer">Wackerling S.A.</div><div class="cert-date">Oct 2022</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Limpieza</span><span class="cert-tag pharma">GMP</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Gestión del Riesgo</div><div class="cert-issuer">Grupo Terra Farma</div><div class="cert-date">Sept 2022</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Riesgo</span><span class="cert-tag pharma">QRM</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Gestión de Calidad y Estado Validado</div><div class="cert-issuer">Grupo Terra Farma</div><div class="cert-date">Nov 2022</div></div></div><div class="cert-tags"><span class="cert-tag pharma">SGC</span><span class="cert-tag pharma">Mantención</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Auditor GMP</div><div class="cert-issuer">Wackerling S.A.</div><div class="cert-date">Jun 2023</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Auditoría</span><span class="cert-tag pharma">GMP</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Softwares HPLC: OpenLab y EZChrome</div><div class="cert-issuer">ChromSupport</div><div class="cert-date">Jun 2023</div></div></div><div class="cert-tags"><span class="cert-tag pharma">HPLC</span><span class="cert-tag pharma">CSV</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Auditor ISO 9001 y 13485</div><div class="cert-issuer">M&R Asociados</div><div class="cert-date">May 2024</div></div></div><div class="cert-tags"><span class="cert-tag pharma">ISO</span><span class="cert-tag pharma">Auditoría</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Estadística para Revisión Anual (APR)</div><div class="cert-issuer">Korval Capacitaciones</div><div class="cert-date">Jun 2024</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Minitab</span><span class="cert-tag pharma">APR</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Anexo 7 ISP: Sistemas de Agua</div><div class="cert-issuer">Daslabor</div><div class="cert-date">May 2026</div></div></div><div class="cert-tags"><span class="cert-tag pharma">Agua Purificada</span><span class="cert-tag pharma">ISP</span></div></div></div>
+
+            <div class="cert-card"><div class="cert-accent pharma"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge pharma"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V6l8-4z"/><polyline points="9 12 11 14 15 10"/></svg></div><div class="cert-info"><div class="cert-name">Presión Diferencial en Cuartos Limpios</div><div class="cert-issuer">Vaisala</div><div class="cert-date">Jul 2026</div></div></div><div class="cert-tags"><span class="cert-tag pharma">HVAC</span><span class="cert-tag pharma">Cleanrooms</span></div></div></div>
+
+            <!-- PROGRAMACIÓN Y DATOS (1) -->
+            <div class="cert-card"><div class="cert-accent data"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge data"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></div><div class="cert-info"><div class="cert-name">Introducción a Python</div><div class="cert-issuer">BiblioRedes</div><div class="cert-date">Sept 2023</div></div></div><div class="cert-tags"><span class="cert-tag data">Python</span><span class="cert-tag data">Programación</span></div></div></div>
+
+            <!-- FINANZAS (1) -->
+            <div class="cert-card"><div class="cert-accent finance"></div><div class="cert-body"><div class="cert-top"><div class="cert-badge finance"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="cert-info"><div class="cert-name">Análisis Técnico Bursátil y Trading</div><div class="cert-issuer">XTB Online Investing</div><div class="cert-date">Feb 2024</div></div></div><div class="cert-tags"><span class="cert-tag finance">Inversiones</span><span class="cert-tag finance">Riesgo</span></div></div></div>
+
         </div>
     </div>
 
@@ -427,7 +454,6 @@
 </div>
 
 <script>
-/* (MANTÉN TODO TU JAVASCRIPT EXACTAMENTE IGUAL QUE ANTES) */
 const dot = document.getElementById('cursorDot');
 const capsule = document.getElementById('cursorCapsule');
 const glow = document.getElementById('cursorGlow');
@@ -458,7 +484,7 @@ if (!isTouchDevice) {
             capsule.style.opacity = '0.7';
         }
     });
-    const trailColors = ['#00ccaa','#0099dd','#00b894','#7c5ce0','#a78bfa','#55efc4','#74b9ff'];
+    const trailColors = ['#00b4d8','#0099dd','#00a6c8','#7c5ce0','#a78bfa','#4dd0e1','#74b9ff'];
     function spawnTrail(x, y) {
         const t = Math.random();
         let cls, bg;
